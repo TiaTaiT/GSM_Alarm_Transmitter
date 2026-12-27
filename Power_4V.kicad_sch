@@ -988,6 +988,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "ПИТАНИЕ 4В"
+		(exclude_from_sim no)
+		(at 154.178 18.034 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "137fb3f9-61ea-4225-817a-c4cd51de5174")
+	)
 	(junction
 		(at 187.96 74.93)
 		(diameter 0)
@@ -2077,7 +2089,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6b66cef1-71bd-4de0-91a5-5903946cdc7d")
 		(property "Reference" "C12"

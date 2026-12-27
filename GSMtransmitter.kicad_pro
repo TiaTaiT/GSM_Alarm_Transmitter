@@ -560,11 +560,11 @@
       "plot": "Gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "Gerbers/GSMtransmitter.step",
       "svg": "",
       "vrml": ""
     },
-    "page_layout_descr_file": ""
+    "page_layout_descr_file": "kicad-embed://gost_landscape.kicad_wks"
   },
   "schematic": {
     "annotate_start_num": 0,
@@ -717,7 +717,7 @@
       "model_mode": 4,
       "workbook_filename": ""
     },
-    "page_layout_descr_file": "",
+    "page_layout_descr_file": "kicad-embed://gost_landscape.kicad_wks",
     "plot_directory": "",
     "reuse_designators": true,
     "space_save_all_events": true,
@@ -746,19 +746,19 @@
     ],
     [
       "72572aab-46c4-4091-abb3-71d2258d66fa",
-      "IN_OUT"
+      "СЕНСОРЫ"
     ],
     [
       "5cf28641-501f-463b-b946-4f7e284f1557",
-      "Power_3.3V (page 3)"
+      "ПИТАНИЕ 3,3В"
     ],
     [
       "964271fa-514f-483e-a37b-f0a7ee41d4f8",
-      "Power_4V"
+      "ПИТАНИЕ 4В"
     ],
     [
       "323c1cab-6834-44a8-8654-c93c581ecae7",
-      "RFmodule"
+      "RF МОДУЛЬ"
     ],
     [
       "e36e7992-f69d-4591-9880-6ae3c36efe0e",
@@ -766,11 +766,11 @@
     ],
     [
       "89f536d0-e840-48e9-a183-c973796594df",
-      "SIMcard1"
+      "SIM КАРТА 1"
     ],
     [
       "0766f5ef-5d4e-4bb3-b73a-d8d6c795d8e3",
-      "SIMcard2"
+      "SIM КАРТА 2"
     ],
     [
       "dda67959-ba02-403c-b23d-884c2febecd8",
@@ -778,7 +778,7 @@
     ],
     [
       "22f2c349-a150-4465-81d9-a52b1080446a",
-      "Power_input"
+      "ВВОД ПИТАНИЯ"
     ]
   ],
   "text_variables": {},

@@ -3,7 +3,10 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "bbc92722-7b85-49e8-a662-589426df605a")
-	(paper "A4")
+	(paper "A3")
+	(title_block
+		(title "GSM передатчик")
+	)
 	(lib_symbols
 		(symbol "Mechanical:Fiducial"
 			(exclude_from_sim no)
@@ -102,15 +105,27 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "БЛОК-СХЕМА"
+		(exclude_from_sim no)
+		(at 215.646 28.956 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "06e16577-4d8f-471c-a286-085727890c76")
+	)
 	(junction
-		(at 209.55 53.34)
+		(at 269.24 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf2b4985-9853-4e8f-8691-9e8231af0eee")
 	)
 	(wire
 		(pts
-			(xy 78.74 34.29) (xy 209.55 34.29)
+			(xy 138.43 77.47) (xy 269.24 77.47)
 		)
 		(stroke
 			(width 0)
@@ -120,7 +135,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 130.81) (xy 251.46 130.81)
+			(xy 302.26 173.99) (xy 331.47 173.99)
 		)
 		(stroke
 			(width 0)
@@ -130,7 +145,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 53.34) (xy 140.97 53.34)
+			(xy 190.5 96.52) (xy 200.66 96.52)
 		)
 		(stroke
 			(width 0)
@@ -140,7 +155,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 73.66) (xy 156.21 104.14)
+			(xy 215.9 116.84) (xy 215.9 147.32)
 		)
 		(stroke
 			(width 0)
@@ -150,7 +165,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 55.88) (xy 97.79 55.88)
+			(xy 109.22 99.06) (xy 157.48 99.06)
 		)
 		(stroke
 			(width 0)
@@ -160,7 +175,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 49.53) (xy 78.74 34.29)
+			(xy 138.43 92.71) (xy 138.43 77.47)
 		)
 		(stroke
 			(width 0)
@@ -170,7 +185,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 76.2) (xy 97.79 76.2)
+			(xy 109.22 119.38) (xy 157.48 119.38)
 		)
 		(stroke
 			(width 0)
@@ -180,7 +195,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 110.49) (xy 251.46 110.49)
+			(xy 302.26 153.67) (xy 331.47 153.67)
 		)
 		(stroke
 			(width 0)
@@ -190,7 +205,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 113.03) (xy 251.46 113.03)
+			(xy 302.26 156.21) (xy 331.47 156.21)
 		)
 		(stroke
 			(width 0)
@@ -200,7 +215,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 68.58) (xy 161.29 68.58)
+			(xy 190.5 111.76) (xy 220.98 111.76)
 		)
 		(stroke
 			(width 0)
@@ -210,7 +225,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 43.18) (xy 140.97 43.18)
+			(xy 312.42 86.36) (xy 200.66 86.36)
 		)
 		(stroke
 			(width 0)
@@ -220,7 +235,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 128.27) (xy 251.46 128.27)
+			(xy 302.26 171.45) (xy 331.47 171.45)
 		)
 		(stroke
 			(width 0)
@@ -230,7 +245,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 81.28) (xy 97.79 81.28)
+			(xy 109.22 124.46) (xy 157.48 124.46)
 		)
 		(stroke
 			(width 0)
@@ -240,7 +255,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 60.96) (xy 163.83 60.96)
+			(xy 190.5 104.14) (xy 223.52 104.14)
 		)
 		(stroke
 			(width 0)
@@ -250,7 +265,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 73.66) (xy 250.19 73.66)
+			(xy 302.26 116.84) (xy 309.88 116.84)
 		)
 		(stroke
 			(width 0)
@@ -260,7 +275,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 71.12) (xy 158.75 71.12)
+			(xy 190.5 114.3) (xy 218.44 114.3)
 		)
 		(stroke
 			(width 0)
@@ -270,7 +285,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 73.66) (xy 250.19 99.06)
+			(xy 309.88 116.84) (xy 309.88 142.24)
 		)
 		(stroke
 			(width 0)
@@ -280,7 +295,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 133.35) (xy 251.46 133.35)
+			(xy 302.26 176.53) (xy 331.47 176.53)
 		)
 		(stroke
 			(width 0)
@@ -290,7 +305,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 71.12) (xy 158.75 101.6)
+			(xy 218.44 114.3) (xy 218.44 144.78)
 		)
 		(stroke
 			(width 0)
@@ -300,7 +315,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 99.06) (xy 250.19 99.06)
+			(xy 302.26 142.24) (xy 309.88 142.24)
 		)
 		(stroke
 			(width 0)
@@ -310,7 +325,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 106.68) (xy 213.36 106.68)
+			(xy 213.36 149.86) (xy 273.05 149.86)
 		)
 		(stroke
 			(width 0)
@@ -320,7 +335,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 73.66) (xy 209.55 73.66)
+			(xy 284.48 116.84) (xy 269.24 116.84)
 		)
 		(stroke
 			(width 0)
@@ -330,7 +345,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 53.34) (xy 224.79 53.34)
+			(xy 269.24 96.52) (xy 284.48 96.52)
 		)
 		(stroke
 			(width 0)
@@ -340,7 +355,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 43.18) (xy 252.73 53.34)
+			(xy 312.42 86.36) (xy 312.42 96.52)
 		)
 		(stroke
 			(width 0)
@@ -350,7 +365,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 53.34) (xy 97.79 53.34)
+			(xy 109.22 96.52) (xy 157.48 96.52)
 		)
 		(stroke
 			(width 0)
@@ -360,7 +375,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 125.73) (xy 251.46 125.73)
+			(xy 302.26 168.91) (xy 331.47 168.91)
 		)
 		(stroke
 			(width 0)
@@ -370,7 +385,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 107.95) (xy 251.46 107.95)
+			(xy 302.26 151.13) (xy 331.47 151.13)
 		)
 		(stroke
 			(width 0)
@@ -380,7 +395,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 58.42) (xy 97.79 58.42)
+			(xy 109.22 101.6) (xy 157.48 101.6)
 		)
 		(stroke
 			(width 0)
@@ -390,7 +405,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 73.66) (xy 156.21 73.66)
+			(xy 190.5 116.84) (xy 215.9 116.84)
 		)
 		(stroke
 			(width 0)
@@ -400,7 +415,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 43.18) (xy 140.97 53.34)
+			(xy 200.66 86.36) (xy 200.66 96.52)
 		)
 		(stroke
 			(width 0)
@@ -410,7 +425,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 105.41) (xy 251.46 105.41)
+			(xy 302.26 148.59) (xy 331.47 148.59)
 		)
 		(stroke
 			(width 0)
@@ -420,7 +435,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 34.29) (xy 209.55 53.34)
+			(xy 269.24 77.47) (xy 269.24 96.52)
 		)
 		(stroke
 			(width 0)
@@ -430,7 +445,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 57.15) (xy 173.99 57.15)
+			(xy 190.5 100.33) (xy 233.68 100.33)
 		)
 		(stroke
 			(width 0)
@@ -440,7 +455,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 77.47) (xy 224.79 77.47)
+			(xy 223.52 120.65) (xy 284.48 120.65)
 		)
 		(stroke
 			(width 0)
@@ -450,7 +465,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 135.89) (xy 251.46 135.89)
+			(xy 302.26 179.07) (xy 331.47 179.07)
 		)
 		(stroke
 			(width 0)
@@ -460,7 +475,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 104.14) (xy 213.36 104.14)
+			(xy 215.9 147.32) (xy 273.05 147.32)
 		)
 		(stroke
 			(width 0)
@@ -470,7 +485,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 68.58) (xy 161.29 99.06)
+			(xy 220.98 111.76) (xy 220.98 142.24)
 		)
 		(stroke
 			(width 0)
@@ -480,7 +495,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 53.34) (xy 209.55 73.66)
+			(xy 269.24 96.52) (xy 269.24 116.84)
 		)
 		(stroke
 			(width 0)
@@ -490,7 +505,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 101.6) (xy 213.36 101.6)
+			(xy 218.44 144.78) (xy 273.05 144.78)
 		)
 		(stroke
 			(width 0)
@@ -500,7 +515,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 78.74) (xy 97.79 78.74)
+			(xy 109.22 121.92) (xy 157.48 121.92)
 		)
 		(stroke
 			(width 0)
@@ -510,7 +525,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 76.2) (xy 153.67 106.68)
+			(xy 213.36 119.38) (xy 213.36 149.86)
 		)
 		(stroke
 			(width 0)
@@ -520,7 +535,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 78.74) (xy 151.13 110.49)
+			(xy 210.82 121.92) (xy 210.82 153.67)
 		)
 		(stroke
 			(width 0)
@@ -530,7 +545,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 53.34) (xy 209.55 53.34)
+			(xy 247.65 96.52) (xy 269.24 96.52)
 		)
 		(stroke
 			(width 0)
@@ -540,7 +555,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 78.74) (xy 151.13 78.74)
+			(xy 190.5 121.92) (xy 210.82 121.92)
 		)
 		(stroke
 			(width 0)
@@ -550,7 +565,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 49.53) (xy 78.74 49.53)
+			(xy 109.22 92.71) (xy 138.43 92.71)
 		)
 		(stroke
 			(width 0)
@@ -560,7 +575,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 53.34) (xy 252.73 53.34)
+			(xy 302.26 96.52) (xy 312.42 96.52)
 		)
 		(stroke
 			(width 0)
@@ -570,7 +585,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 76.2) (xy 153.67 76.2)
+			(xy 190.5 119.38) (xy 213.36 119.38)
 		)
 		(stroke
 			(width 0)
@@ -580,7 +595,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 115.57) (xy 242.57 115.57)
+			(xy 331.47 158.75) (xy 302.26 158.75)
 		)
 		(stroke
 			(width 0)
@@ -590,7 +605,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 110.49) (xy 213.36 110.49)
+			(xy 210.82 153.67) (xy 273.05 153.67)
 		)
 		(stroke
 			(width 0)
@@ -600,7 +615,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 63.5) (xy 97.79 63.5)
+			(xy 109.22 106.68) (xy 157.48 106.68)
 		)
 		(stroke
 			(width 0)
@@ -610,7 +625,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 60.96) (xy 163.83 77.47)
+			(xy 223.52 104.14) (xy 223.52 120.65)
 		)
 		(stroke
 			(width 0)
@@ -620,7 +635,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 99.06) (xy 213.36 99.06)
+			(xy 220.98 142.24) (xy 273.05 142.24)
 		)
 		(stroke
 			(width 0)
@@ -629,7 +644,7 @@
 		(uuid "ffc267dd-fc16-44a3-b354-16961f7cbf92")
 	)
 	(label "ALARM_IN3"
-		(at 67.31 58.42 0)
+		(at 127 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -639,7 +654,7 @@
 		(uuid "34b93a8f-53e0-415f-a666-a67611fe24c3")
 	)
 	(label "ALARM_PULLUP"
-		(at 67.31 63.5 0)
+		(at 127 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -649,7 +664,7 @@
 		(uuid "5eda0c17-9fc8-4f54-a57b-9a38912ebe75")
 	)
 	(label "ALARM_IN1"
-		(at 67.31 53.34 0)
+		(at 127 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -659,7 +674,7 @@
 		(uuid "63fa0538-d426-4c64-860e-53927dd508d2")
 	)
 	(label "UART2_RX"
-		(at 171.45 101.6 0)
+		(at 231.14 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -669,7 +684,7 @@
 		(uuid "6eb57a9b-a9f8-4391-9ee5-b25168b7808e")
 	)
 	(label "4V_ENABLE"
-		(at 133.35 60.96 0)
+		(at 193.04 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -679,7 +694,7 @@
 		(uuid "7ac3cfed-4fb8-41a2-accf-a269f875f7f9")
 	)
 	(label "UART2_TX"
-		(at 171.45 99.06 0)
+		(at 231.14 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -689,7 +704,7 @@
 		(uuid "8ab8eabd-5f0b-4f56-a921-25f8094a30c5")
 	)
 	(label "ALARM_IN2"
-		(at 67.31 55.88 0)
+		(at 127 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -699,7 +714,7 @@
 		(uuid "a6be608c-9ca8-40af-9bd2-2be43530ac96")
 	)
 	(label "RF_ENABLE"
-		(at 171.45 110.49 0)
+		(at 231.14 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -709,7 +724,7 @@
 		(uuid "c176218b-3d0a-45eb-bab0-d8f62e817d00")
 	)
 	(label "UART2_DTR"
-		(at 171.45 106.68 0)
+		(at 231.14 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -719,7 +734,7 @@
 		(uuid "deee63c8-79d9-462e-a77b-e17cf8bc71be")
 	)
 	(label "UART2_RI"
-		(at 171.45 104.14 0)
+		(at 231.14 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -729,7 +744,7 @@
 		(uuid "e24cbae8-1e02-47d3-9590-4c353c4803da")
 	)
 	(label "BATTERY_LEVEL"
-		(at 133.35 57.15 0)
+		(at 193.04 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -740,7 +755,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 45.72 191.77 0)
+		(at 62.23 279.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -751,7 +766,7 @@
 		(fields_autoplaced yes)
 		(uuid "1a50b225-d5e2-47fd-b129-da3fe96b35a1")
 		(property "Reference" "FID6"
-			(at 48.26 190.4999 0)
+			(at 64.77 278.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -762,7 +777,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 48.26 193.0399 0)
+			(at 64.77 280.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -773,7 +788,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 45.72 191.77 0)
+			(at 62.23 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -784,7 +799,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 191.77 0)
+			(at 62.23 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -795,7 +810,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 45.72 191.77 0)
+			(at 62.23 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -816,7 +831,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 17.78 191.77 0)
+		(at 34.29 279.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -827,7 +842,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e22fb2b-c430-4bc6-b52b-16ddc0751c43")
 		(property "Reference" "FID2"
-			(at 20.32 190.4999 0)
+			(at 36.83 278.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -838,7 +853,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 20.32 193.0399 0)
+			(at 36.83 280.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -849,7 +864,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 17.78 191.77 0)
+			(at 34.29 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -860,7 +875,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 17.78 191.77 0)
+			(at 34.29 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -871,7 +886,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 17.78 191.77 0)
+			(at 34.29 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -892,7 +907,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 59.69 186.69 0)
+		(at 76.2 274.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -903,7 +918,7 @@
 		(fields_autoplaced yes)
 		(uuid "47dd6d2d-d766-46f7-ba8b-ca8e92df2fe6")
 		(property "Reference" "FID7"
-			(at 62.23 185.4199 0)
+			(at 78.74 273.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -914,7 +929,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 62.23 187.9599 0)
+			(at 78.74 275.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -925,7 +940,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 59.69 186.69 0)
+			(at 76.2 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -936,7 +951,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 186.69 0)
+			(at 76.2 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -947,7 +962,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 59.69 186.69 0)
+			(at 76.2 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -968,7 +983,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 59.69 191.77 0)
+		(at 76.2 279.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -979,7 +994,7 @@
 		(fields_autoplaced yes)
 		(uuid "9561d221-624b-43a2-b555-41c07eda95e9")
 		(property "Reference" "FID8"
-			(at 62.23 190.4999 0)
+			(at 78.74 278.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -990,7 +1005,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 62.23 193.0399 0)
+			(at 78.74 280.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1001,7 +1016,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 59.69 191.77 0)
+			(at 76.2 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1012,7 +1027,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 191.77 0)
+			(at 76.2 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1023,7 +1038,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 59.69 191.77 0)
+			(at 76.2 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1044,7 +1059,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 31.75 186.69 0)
+		(at 48.26 274.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -1055,7 +1070,7 @@
 		(fields_autoplaced yes)
 		(uuid "d1d32999-2171-4ca9-a9d0-07411678e646")
 		(property "Reference" "FID3"
-			(at 34.29 185.4199 0)
+			(at 50.8 273.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1066,7 +1081,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 34.29 187.9599 0)
+			(at 50.8 275.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1077,7 +1092,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 31.75 186.69 0)
+			(at 48.26 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1088,7 +1103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 186.69 0)
+			(at 48.26 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1099,7 +1114,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 31.75 186.69 0)
+			(at 48.26 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1120,7 +1135,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 31.75 191.77 0)
+		(at 48.26 279.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -1131,7 +1146,7 @@
 		(fields_autoplaced yes)
 		(uuid "d669a248-5eb7-4c1b-b47c-01fbbbb9e91e")
 		(property "Reference" "FID4"
-			(at 34.29 190.4999 0)
+			(at 50.8 278.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1142,7 +1157,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 34.29 193.0399 0)
+			(at 50.8 280.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1153,7 +1168,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 31.75 191.77 0)
+			(at 48.26 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1164,7 +1179,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 191.77 0)
+			(at 48.26 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1175,7 +1190,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 31.75 191.77 0)
+			(at 48.26 279.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1196,7 +1211,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 45.72 186.69 0)
+		(at 62.23 274.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -1207,7 +1222,7 @@
 		(fields_autoplaced yes)
 		(uuid "d7ac3739-667e-47c0-a0d2-ebd13be1b8f2")
 		(property "Reference" "FID5"
-			(at 48.26 185.4199 0)
+			(at 64.77 273.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1218,7 +1233,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 48.26 187.9599 0)
+			(at 64.77 275.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1229,7 +1244,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 45.72 186.69 0)
+			(at 62.23 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1240,7 +1255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 186.69 0)
+			(at 62.23 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1251,7 +1266,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 45.72 186.69 0)
+			(at 62.23 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1272,7 +1287,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 17.78 186.69 0)
+		(at 34.29 274.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -1283,7 +1298,7 @@
 		(fields_autoplaced yes)
 		(uuid "def1bdec-c8c1-4f6c-9584-69a51836cda0")
 		(property "Reference" "FID1"
-			(at 20.32 185.4199 0)
+			(at 36.83 273.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1294,7 +1309,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 20.32 187.9599 0)
+			(at 36.83 275.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1305,7 +1320,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 17.78 186.69 0)
+			(at 34.29 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1316,7 +1331,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 17.78 186.69 0)
+			(at 34.29 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1327,7 +1342,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 17.78 186.69 0)
+			(at 34.29 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1347,7 +1362,7 @@
 		)
 	)
 	(sheet
-		(at 251.46 123.19)
+		(at 331.47 166.37)
 		(size 12.7 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1362,8 +1377,8 @@
 			(color 0 255 0 1)
 		)
 		(uuid "0766f5ef-5d4e-4bb3-b73a-d8d6c795d8e3")
-		(property "Sheetname" "SIMcard2"
-			(at 251.46 122.4784 0)
+		(property "Sheetname" "SIM КАРТА 2"
+			(at 331.47 165.6584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1374,7 +1389,7 @@
 			)
 		)
 		(property "Sheetfile" "SIMcard.kicad_sch"
-			(at 251.46 139.0146 0)
+			(at 331.47 182.1946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1385,7 +1400,7 @@
 			)
 		)
 		(pin "CLK" input
-			(at 251.46 130.81 180)
+			(at 331.47 173.99 180)
 			(uuid "3bab79c7-3119-4721-8497-0439031f0883")
 			(effects
 				(font
@@ -1395,7 +1410,7 @@
 			)
 		)
 		(pin "DATA" bidirectional
-			(at 251.46 128.27 180)
+			(at 331.47 171.45 180)
 			(uuid "dafd35ed-b35c-46d5-a828-a54dca40c66a")
 			(effects
 				(font
@@ -1405,7 +1420,7 @@
 			)
 		)
 		(pin "DET" passive
-			(at 251.46 135.89 180)
+			(at 331.47 179.07 180)
 			(uuid "8ed806df-6ce3-41b6-ad9b-83145584e3c7")
 			(effects
 				(font
@@ -1415,7 +1430,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 251.46 133.35 180)
+			(at 331.47 176.53 180)
 			(uuid "dbec25fe-9657-4347-9958-2b5407b62ad0")
 			(effects
 				(font
@@ -1425,7 +1440,7 @@
 			)
 		)
 		(pin "VDD" input
-			(at 251.46 125.73 180)
+			(at 331.47 168.91 180)
 			(uuid "260ac284-6830-49b9-a6e1-01099769b519")
 			(effects
 				(font
@@ -1443,7 +1458,7 @@
 		)
 	)
 	(sheet
-		(at 173.99 49.53)
+		(at 233.68 92.71)
 		(size 13.97 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1458,8 +1473,8 @@
 			(color 255 202 177 1)
 		)
 		(uuid "22f2c349-a150-4465-81d9-a52b1080446a")
-		(property "Sheetname" "Power_input"
-			(at 173.99 48.8184 0)
+		(property "Sheetname" "ВВОД ПИТАНИЯ"
+			(at 233.68 91.9984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1470,7 +1485,7 @@
 			)
 		)
 		(property "Sheetfile" "Power_input.kicad_sch"
-			(at 173.99 60.2746 0)
+			(at 233.68 103.4546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1481,7 +1496,7 @@
 			)
 		)
 		(pin "VBAT_LEVEL" output
-			(at 173.99 57.15 180)
+			(at 233.68 100.33 180)
 			(uuid "7489402a-b872-4684-9deb-f61181573014")
 			(effects
 				(font
@@ -1491,7 +1506,7 @@
 			)
 		)
 		(pin "VBAT_OUT" output
-			(at 187.96 53.34 0)
+			(at 247.65 96.52 0)
 			(uuid "3d19e6de-4688-49cb-817b-3c3350404ef7")
 			(effects
 				(font
@@ -1509,7 +1524,7 @@
 		)
 	)
 	(sheet
-		(at 213.36 96.52)
+		(at 273.05 139.7)
 		(size 29.21 41.91)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1524,8 +1539,8 @@
 			(color 218 200 255 1)
 		)
 		(uuid "323c1cab-6834-44a8-8654-c93c581ecae7")
-		(property "Sheetname" "RFmodule"
-			(at 213.36 95.8084 0)
+		(property "Sheetname" "RF МОДУЛЬ"
+			(at 273.05 138.9884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1536,7 +1551,7 @@
 			)
 		)
 		(property "Sheetfile" "rf_module.kicad_sch"
-			(at 213.36 139.0146 0)
+			(at 273.05 182.1946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1547,7 +1562,7 @@
 			)
 		)
 		(pin "+4V" input
-			(at 242.57 99.06 0)
+			(at 302.26 142.24 0)
 			(uuid "2dbc3718-6fbc-45fa-a9c9-20eb5e1d9898")
 			(effects
 				(font
@@ -1557,7 +1572,7 @@
 			)
 		)
 		(pin "~{RF_ENABLE}" input
-			(at 213.36 110.49 180)
+			(at 273.05 153.67 180)
 			(uuid "9eb776f4-54a4-4b0e-99d4-23351759ed92")
 			(effects
 				(font
@@ -1567,7 +1582,7 @@
 			)
 		)
 		(pin "UART_DTR" input
-			(at 213.36 106.68 180)
+			(at 273.05 149.86 180)
 			(uuid "56eb2e47-7f4e-45c5-b6f1-41bbf600fa15")
 			(effects
 				(font
@@ -1577,7 +1592,7 @@
 			)
 		)
 		(pin "SIM1_CLK" output
-			(at 242.57 110.49 0)
+			(at 302.26 153.67 0)
 			(uuid "6d6a9132-4d6e-4401-9efe-c4e9a5810729")
 			(effects
 				(font
@@ -1587,7 +1602,7 @@
 			)
 		)
 		(pin "SIM1_DATA" bidirectional
-			(at 242.57 107.95 0)
+			(at 302.26 151.13 0)
 			(uuid "7b8fcf18-ebf2-4b4e-8080-5bb08bafaa54")
 			(effects
 				(font
@@ -1597,7 +1612,7 @@
 			)
 		)
 		(pin "SIM1_DET" passive
-			(at 242.57 115.57 0)
+			(at 302.26 158.75 0)
 			(uuid "391da0b4-4f45-4149-bebe-8b69e74f6d7c")
 			(effects
 				(font
@@ -1607,7 +1622,7 @@
 			)
 		)
 		(pin "SIM1_RST" output
-			(at 242.57 113.03 0)
+			(at 302.26 156.21 0)
 			(uuid "15debdaa-685d-4302-900b-6fbbb32b8fa0")
 			(effects
 				(font
@@ -1617,7 +1632,7 @@
 			)
 		)
 		(pin "SIM1_VDD" output
-			(at 242.57 105.41 0)
+			(at 302.26 148.59 0)
 			(uuid "89203735-0d57-415b-bb9a-0d76b8dcd389")
 			(effects
 				(font
@@ -1627,7 +1642,7 @@
 			)
 		)
 		(pin "SIM2_CLK" output
-			(at 242.57 130.81 0)
+			(at 302.26 173.99 0)
 			(uuid "a788543d-358c-4dc4-8c59-f74c4f2a843c")
 			(effects
 				(font
@@ -1637,7 +1652,7 @@
 			)
 		)
 		(pin "SIM2_DATA" bidirectional
-			(at 242.57 128.27 0)
+			(at 302.26 171.45 0)
 			(uuid "b319d7d9-06b9-406b-a531-70612f61fc30")
 			(effects
 				(font
@@ -1647,7 +1662,7 @@
 			)
 		)
 		(pin "SIM2_DET" passive
-			(at 242.57 135.89 0)
+			(at 302.26 179.07 0)
 			(uuid "5746ae22-47ba-4f97-a85f-a3e8135ad2a3")
 			(effects
 				(font
@@ -1657,7 +1672,7 @@
 			)
 		)
 		(pin "SIM2_RST" output
-			(at 242.57 133.35 0)
+			(at 302.26 176.53 0)
 			(uuid "2b0ba219-f6bc-42f6-b8a1-ed60867f0363")
 			(effects
 				(font
@@ -1667,7 +1682,7 @@
 			)
 		)
 		(pin "SIM2_VDD" output
-			(at 242.57 125.73 0)
+			(at 302.26 168.91 0)
 			(uuid "13930f9e-c13c-49e8-ba77-a374632d87b3")
 			(effects
 				(font
@@ -1677,7 +1692,7 @@
 			)
 		)
 		(pin "UART_RI" input
-			(at 213.36 104.14 180)
+			(at 273.05 147.32 180)
 			(uuid "f39a7fae-c332-48d4-a793-349f20f86610")
 			(effects
 				(font
@@ -1687,7 +1702,7 @@
 			)
 		)
 		(pin "UART_RX" output
-			(at 213.36 99.06 180)
+			(at 273.05 142.24 180)
 			(uuid "3df4fa6d-6b4e-4357-ab1a-93ebe6e1ddb6")
 			(effects
 				(font
@@ -1697,7 +1712,7 @@
 			)
 		)
 		(pin "UART_TX" input
-			(at 213.36 101.6 180)
+			(at 273.05 144.78 180)
 			(uuid "3b7ca146-ea41-43e3-9384-a872993fc334")
 			(effects
 				(font
@@ -1715,7 +1730,7 @@
 		)
 	)
 	(sheet
-		(at 224.79 50.8)
+		(at 284.48 93.98)
 		(size 17.78 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1730,8 +1745,8 @@
 			(color 255 203 179 1)
 		)
 		(uuid "5cf28641-501f-463b-b946-4f7e284f1557")
-		(property "Sheetname" "Power_3.3V (page 3)"
-			(at 224.79 50.0884 0)
+		(property "Sheetname" "ПИТАНИЕ 3,3В"
+			(at 284.48 93.2684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1742,7 +1757,7 @@
 			)
 		)
 		(property "Sheetfile" "PowerSupply.kicad_sch"
-			(at 224.79 56.4646 0)
+			(at 284.48 99.6446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1753,7 +1768,7 @@
 			)
 		)
 		(pin "VBAT_IN" input
-			(at 224.79 53.34 180)
+			(at 284.48 96.52 180)
 			(uuid "42428757-899e-490b-956c-832b177f868c")
 			(effects
 				(font
@@ -1763,7 +1778,7 @@
 			)
 		)
 		(pin "+3V3" output
-			(at 242.57 53.34 0)
+			(at 302.26 96.52 0)
 			(uuid "026371f4-a1c3-427d-9024-24a930be31e8")
 			(effects
 				(font
@@ -1781,7 +1796,7 @@
 		)
 	)
 	(sheet
-		(at 31.75 46.99)
+		(at 91.44 90.17)
 		(size 17.78 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1796,8 +1811,8 @@
 			(color 255 148 253 1)
 		)
 		(uuid "72572aab-46c4-4091-abb3-71d2258d66fa")
-		(property "Sheetname" "IN_OUT"
-			(at 31.75 46.2784 0)
+		(property "Sheetname" "СЕНСОРЫ"
+			(at 91.44 89.4584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1808,7 +1823,7 @@
 			)
 		)
 		(property "Sheetfile" "IN_OUT.kicad_sch"
-			(at 31.75 66.6246 0)
+			(at 91.44 109.8046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1819,7 +1834,7 @@
 			)
 		)
 		(pin "SENS1_OUT" output
-			(at 49.53 53.34 0)
+			(at 109.22 96.52 0)
 			(uuid "2a8c40fb-7878-46d8-9915-6ffeb05dc516")
 			(effects
 				(font
@@ -1829,7 +1844,7 @@
 			)
 		)
 		(pin "SENS2_OUT" output
-			(at 49.53 55.88 0)
+			(at 109.22 99.06 0)
 			(uuid "f3bcc8d0-3b9b-443e-bee1-bc79af16620f")
 			(effects
 				(font
@@ -1839,7 +1854,7 @@
 			)
 		)
 		(pin "SENS3_OUT" output
-			(at 49.53 58.42 0)
+			(at 109.22 101.6 0)
 			(uuid "5d946b68-44cf-4a11-8147-2273029344d5")
 			(effects
 				(font
@@ -1849,7 +1864,7 @@
 			)
 		)
 		(pin "SENSOR_POWER" input
-			(at 49.53 63.5 0)
+			(at 109.22 106.68 0)
 			(uuid "8b4462c4-0f6f-47d0-9372-5b81553ca076")
 			(effects
 				(font
@@ -1859,7 +1874,7 @@
 			)
 		)
 		(pin "VBAT_IN" input
-			(at 49.53 49.53 0)
+			(at 109.22 92.71 0)
 			(uuid "8fb3fc4e-625b-4bbd-8090-8dd7b98144c2")
 			(effects
 				(font
@@ -1877,7 +1892,7 @@
 		)
 	)
 	(sheet
-		(at 251.46 102.87)
+		(at 331.47 146.05)
 		(size 12.7 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1892,8 +1907,8 @@
 			(color 0 255 0 0.9)
 		)
 		(uuid "89f536d0-e840-48e9-a183-c973796594df")
-		(property "Sheetname" "SIMcard1"
-			(at 251.46 102.1584 0)
+		(property "Sheetname" "SIM КАРТА 1"
+			(at 331.47 145.3384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1904,7 +1919,7 @@
 			)
 		)
 		(property "Sheetfile" "SIMcard.kicad_sch"
-			(at 251.46 118.6946 0)
+			(at 331.47 161.8746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1915,7 +1930,7 @@
 			)
 		)
 		(pin "CLK" input
-			(at 251.46 110.49 180)
+			(at 331.47 153.67 180)
 			(uuid "e5efc804-a5fe-4f1a-b9bb-bfbdfe6e1f41")
 			(effects
 				(font
@@ -1925,7 +1940,7 @@
 			)
 		)
 		(pin "DATA" bidirectional
-			(at 251.46 107.95 180)
+			(at 331.47 151.13 180)
 			(uuid "501068d2-387b-4935-a3d5-85cde10b4154")
 			(effects
 				(font
@@ -1935,7 +1950,7 @@
 			)
 		)
 		(pin "DET" passive
-			(at 251.46 115.57 180)
+			(at 331.47 158.75 180)
 			(uuid "069e25a0-83e7-45a3-922e-be8125dcbded")
 			(effects
 				(font
@@ -1945,7 +1960,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 251.46 113.03 180)
+			(at 331.47 156.21 180)
 			(uuid "fe20dc78-4019-4a18-a1b9-eca05bb6fe3c")
 			(effects
 				(font
@@ -1955,7 +1970,7 @@
 			)
 		)
 		(pin "VDD" input
-			(at 251.46 105.41 180)
+			(at 331.47 148.59 180)
 			(uuid "1e1d233e-7d25-497d-b597-4a9c2aa7b53c")
 			(effects
 				(font
@@ -1973,7 +1988,7 @@
 		)
 	)
 	(sheet
-		(at 224.79 71.12)
+		(at 284.48 114.3)
 		(size 17.78 8.89)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1988,8 +2003,8 @@
 			(color 255 208 191 1)
 		)
 		(uuid "964271fa-514f-483e-a37b-f0a7ee41d4f8")
-		(property "Sheetname" "Power_4V"
-			(at 224.79 70.4084 0)
+		(property "Sheetname" "ПИТАНИЕ 4В"
+			(at 284.48 113.5884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2000,7 +2015,7 @@
 			)
 		)
 		(property "Sheetfile" "Power_4V.kicad_sch"
-			(at 224.79 80.5946 0)
+			(at 284.48 123.7746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2011,7 +2026,7 @@
 			)
 		)
 		(pin "ENABLE" input
-			(at 224.79 77.47 180)
+			(at 284.48 120.65 180)
 			(uuid "0bb2005d-7b19-4d0f-8026-2dd4b3183a63")
 			(effects
 				(font
@@ -2021,7 +2036,7 @@
 			)
 		)
 		(pin "VBAT_IN" input
-			(at 224.79 73.66 180)
+			(at 284.48 116.84 180)
 			(uuid "cb63c6aa-6ad1-40b0-9868-b195844fb3bc")
 			(effects
 				(font
@@ -2031,7 +2046,7 @@
 			)
 		)
 		(pin "+4V" input
-			(at 242.57 73.66 0)
+			(at 302.26 116.84 0)
 			(uuid "3745a4ca-ae8f-4109-8e56-016d8d4e3d08")
 			(effects
 				(font
@@ -2049,7 +2064,7 @@
 		)
 	)
 	(sheet
-		(at 97.79 50.8)
+		(at 157.48 93.98)
 		(size 33.02 34.29)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2065,7 +2080,7 @@
 		)
 		(uuid "dda67959-ba02-403c-b23d-884c2febecd8")
 		(property "Sheetname" "MCU"
-			(at 97.79 50.0884 0)
+			(at 157.48 93.2684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2076,7 +2091,7 @@
 			)
 		)
 		(property "Sheetfile" "MCU.kicad_sch"
-			(at 97.79 85.6746 0)
+			(at 157.48 128.8546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2087,7 +2102,7 @@
 			)
 		)
 		(pin "BATTERY_LEVEL" input
-			(at 130.81 57.15 0)
+			(at 190.5 100.33 0)
 			(uuid "9654d6c9-39e7-40f1-b1b1-a1df4d7ca80b")
 			(effects
 				(font
@@ -2097,7 +2112,7 @@
 			)
 		)
 		(pin "RF_ENABLE" output
-			(at 130.81 78.74 0)
+			(at 190.5 121.92 0)
 			(uuid "1d3a3682-b7be-4062-a8d5-917e3feda0b4")
 			(effects
 				(font
@@ -2107,7 +2122,7 @@
 			)
 		)
 		(pin "RF_POWER_EN" output
-			(at 130.81 60.96 0)
+			(at 190.5 104.14 0)
 			(uuid "c1a75d64-bdaa-40e8-8542-17551140f989")
 			(effects
 				(font
@@ -2117,7 +2132,7 @@
 			)
 		)
 		(pin "UART2_DTR" input
-			(at 130.81 76.2 0)
+			(at 190.5 119.38 0)
 			(uuid "6a6d2c61-0618-456b-adcb-9b7336390009")
 			(effects
 				(font
@@ -2127,7 +2142,7 @@
 			)
 		)
 		(pin "UART2_RI" input
-			(at 130.81 73.66 0)
+			(at 190.5 116.84 0)
 			(uuid "686fdbfa-f56e-469c-b2f1-ed2f22f8e370")
 			(effects
 				(font
@@ -2137,7 +2152,7 @@
 			)
 		)
 		(pin "UART2_RX" input
-			(at 130.81 71.12 0)
+			(at 190.5 114.3 0)
 			(uuid "fb1f1433-dd15-4892-b239-797879fa8c6b")
 			(effects
 				(font
@@ -2147,7 +2162,7 @@
 			)
 		)
 		(pin "UART2_TX" output
-			(at 130.81 68.58 0)
+			(at 190.5 111.76 0)
 			(uuid "f6581195-36f2-40a3-8e8d-4124d90233bf")
 			(effects
 				(font
@@ -2157,7 +2172,7 @@
 			)
 		)
 		(pin "USB_D+" bidirectional
-			(at 97.79 78.74 180)
+			(at 157.48 121.92 180)
 			(uuid "b2f517db-b8cb-4be0-9a44-be6cb1e17e92")
 			(effects
 				(font
@@ -2167,7 +2182,7 @@
 			)
 		)
 		(pin "USB_D-" bidirectional
-			(at 97.79 76.2 180)
+			(at 157.48 119.38 180)
 			(uuid "c1f36fdb-07ad-4c11-9b7d-fb7b8c30ed97")
 			(effects
 				(font
@@ -2177,7 +2192,7 @@
 			)
 		)
 		(pin "+3V3" input
-			(at 130.81 53.34 0)
+			(at 190.5 96.52 0)
 			(uuid "da333ae8-f673-46f2-8e84-a76c4f0b6c0c")
 			(effects
 				(font
@@ -2187,7 +2202,7 @@
 			)
 		)
 		(pin "VBUS_SENSING" input
-			(at 97.79 81.28 180)
+			(at 157.48 124.46 180)
 			(uuid "ab0efb9b-22ea-41fd-8b82-04a76785bbbe")
 			(effects
 				(font
@@ -2197,7 +2212,7 @@
 			)
 		)
 		(pin "ALARM_INPUT1" input
-			(at 97.79 53.34 180)
+			(at 157.48 96.52 180)
 			(uuid "a422a5bb-f245-4f9b-ba74-a8cc805d44bd")
 			(effects
 				(font
@@ -2207,7 +2222,7 @@
 			)
 		)
 		(pin "ALARM_INPUT2" input
-			(at 97.79 55.88 180)
+			(at 157.48 99.06 180)
 			(uuid "b7d1c0c4-d9eb-4e94-b8c5-8a7c2fae7863")
 			(effects
 				(font
@@ -2217,7 +2232,7 @@
 			)
 		)
 		(pin "ALARM_INPUT3" input
-			(at 97.79 58.42 180)
+			(at 157.48 101.6 180)
 			(uuid "89b9f130-1ff9-4a3c-82f3-9e9a56c3a322")
 			(effects
 				(font
@@ -2227,7 +2242,7 @@
 			)
 		)
 		(pin "ALARM_PULLUP" output
-			(at 97.79 63.5 180)
+			(at 157.48 106.68 180)
 			(uuid "0616a548-b6a7-4d0c-9f8b-020a869563a5")
 			(effects
 				(font
@@ -2245,7 +2260,7 @@
 		)
 	)
 	(sheet
-		(at 33.02 73.66)
+		(at 92.71 116.84)
 		(size 16.51 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2261,7 +2276,7 @@
 		)
 		(uuid "e36e7992-f69d-4591-9880-6ae3c36efe0e")
 		(property "Sheetname" "USB"
-			(at 33.02 72.9484 0)
+			(at 92.71 116.1284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2272,7 +2287,7 @@
 			)
 		)
 		(property "Sheetfile" "USB.kicad_sch"
-			(at 33.02 84.4046 0)
+			(at 92.71 127.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2283,7 +2298,7 @@
 			)
 		)
 		(pin "USB_D+" bidirectional
-			(at 49.53 78.74 0)
+			(at 109.22 121.92 0)
 			(uuid "d5601e31-4a8c-44c0-955f-2939bcb70d29")
 			(effects
 				(font
@@ -2293,7 +2308,7 @@
 			)
 		)
 		(pin "USB_D-" bidirectional
-			(at 49.53 76.2 0)
+			(at 109.22 119.38 0)
 			(uuid "078a0068-a12f-4fc3-8505-651ac976317d")
 			(effects
 				(font
@@ -2303,7 +2318,7 @@
 			)
 		)
 		(pin "VBUS_SENSING" output
-			(at 49.53 81.28 0)
+			(at 109.22 124.46 0)
 			(uuid "740395f0-6fa4-46ef-b81f-597877fd0de2")
 			(effects
 				(font
@@ -2326,4 +2341,35 @@
 		)
 	)
 	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "gost_landscape.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WC6IO0nAEYqgjFAc9pUwaAq7rGQvf7J+ej28lrFVi+Ra0Qr0XvBpp0PVIKJocju3inLuMxu
+				WJMBZ+8LfABnAHoALNo2GUZx9Wyv+vGO7GqGEQi0h1NBVbQbu4asUlxtNdu0DUOHHXuz3S4LorjC
+				2E01EGgMV8+VUWw3dfNo1moMH81SFXzgYBtVTc4wznZ5FqxD7VTQq7ccP9gGTKJmWIeqoOVcJzCQ
+				DVVL8SfCVhDFDBBgIzTR1VmonOtDBRi2oWoZrJTd7jX9n7Khe3Oye/9Ms1rmYPfHZufeRc3LSf+n
+				jA0dvmaRc3bwZWv+XePfzun8KCGM/7Cfewzne/kzOnz97xpCdtQnfM1OdoRSwyL6ns9/yCEXdTKt
+				OdMw+9FeW47UoQcp1/Kgs+ReeFeQbod89jhy6K+b4b9sl8309ehUweEadu1UTChOpuuy4U1LLpJO
+				lVtSuhJakbPaCV0eintGDej97uhEuhmOcrWX1TbJb5lclmu6pItyMa5v1WZ1wyIHzIIiICx/hlaE
+				zSDtgyDQGGvlWpxSbsstXdJLQQAB1cP21+/uObTaZWza0c22HZYs36ROMpS0m+FjF6MbeD2fZOgw
+				wZ3rg/x/m2kOFM+HkHnw/SDTPLsg89wrZHil5ZLQ0Wmkp4vQlk4KkREFxB1+PPn90ttfe+myyeUD
+				umO5J3flmlwuU5xO7sejFKfRiSWBbahBUahmpCAFSSHDGnGRwBiC1Z0dskgQgjAUw4AcCGIcAhlC
+				HCFEQAwhhBhjREauHS1W9GqoT2ej9oib6AkUZ1xytemsseM0xpmg8F4VpZ0BeQEinRqXR/LHvcXM
+				zxBtuIUaw8HcSNawPE002iKV23H6UV273ntSIAlTA5N1ZdrndCiVe6uBaRiHYYiKq9GgNrTeNTRf
+				NfUJ/32bWh9/57DHw7uQxz4ULHfFeApmWDLvyo3GHRcRbczSKYx08fXGVh6xzSXRvDpB6BApYY8y
+				6sEbrKBGeegRkrjMrCrrLxeLYxp0HswTCskvDBMXTHE/T+ByeqaPP3qdKzND8/1VD3bUDeJn0Y9z
+				gDZPfEvFjAaAJZpbLUtz3kaxhDe3Snk/4OyFwqFNmJyv7iYuCzQrtB3ykyQKiwBJcw2JxNU32g3/
+				kVAxeFgRdQg12uIi1pyRGPpIH4Xa+rlwJouAD+8zrEHs/Mj95yRfSbzxr/d0A4lRg1eZtAqJQBlT
+				3zHGdrqzkPo5zEAHci6R5WaJ7M8aOMeYTH8ylU/JOjqDbeYB3A/SED8iC0uFsZZlGFxjlGVAmFBW
+				Sg295mriH68MGT6sxAPRzPNjscyiXi6CHelA4On6CGhR0TBQg6X1agUnjA2o+EQ8+EMjOt0EE3O1
+				KZXjk96NgCgPyIEYPya3WbCT53yDvYomiSBeq3cTdXyh8ErjMLtLd9lDpdvsZ53W2mh1ArZ1o9W/
+				pn4MvGAJn4RflojuA5iT3WAhYm7x+ywpKbA6SP8AsvhaPKoyXAVabGD5KqtYRIZHh+1qjSosK7Zk
+				WnUXr26KKLGZ9FmofbXdLWEkLIYWnz6CoHAJ1aETYyMLDNADH7/BUkuXmDcZVyKv/jweRknOlknx
+				InFQ+uGQOpYGNF5vgyfg9IZKup03LTR7DEu7ADGKQmGCR30jTPWNMAURYVmFlx3OQiIuT/p0NIV4
+				k5jbGQYYpblIqpu8oZ6A0nlGAufJ/aGmRk8NeaaILFcB|
+			)
+			(checksum "9180C2D8C133E7F089AA5E43F4962E04")
+		)
+	)
 )

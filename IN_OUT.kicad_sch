@@ -3527,89 +3527,101 @@
 			)
 		)
 	)
+	(text "СЕНСОРЫ"
+		(exclude_from_sim no)
+		(at 144.78 15.24 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "a660330c-1755-4aa4-88b8-853deae4e3b7")
+	)
 	(junction
-		(at 63.5 119.38)
+		(at 78.74 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "35c87611-937d-4525-9eee-1f6f1e4d5f42")
 	)
 	(junction
-		(at 99.06 43.18)
+		(at 114.3 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6dae5ad5-555d-444f-b401-0b8085232fd4")
 	)
 	(junction
-		(at 63.5 82.55)
+		(at 78.74 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9b3c40bc-52d9-405f-ade7-ed0fb8bc9e97")
 	)
 	(junction
-		(at 81.28 43.18)
+		(at 96.52 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9b439ad7-32de-4ce9-bc90-269bd54eab36")
 	)
 	(junction
-		(at 81.28 119.38)
+		(at 96.52 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0a38c64-6906-496d-8fd9-a25b27e39483")
 	)
 	(junction
-		(at 127 55.88)
+		(at 142.24 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2185d55-afcb-4c1a-9acd-6ed82e85a102")
 	)
 	(junction
-		(at 81.28 82.55)
+		(at 96.52 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a716ac2b-6049-45e9-a045-880209100a6d")
 	)
 	(junction
-		(at 119.38 43.18)
+		(at 134.62 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "af58ce58-e851-43f6-9ab8-7ec6a2fb0353")
 	)
 	(junction
-		(at 181.61 106.68)
+		(at 196.85 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b1fa68f8-09ff-451c-a5c3-685948a54836")
 	)
 	(junction
-		(at 81.28 157.48)
+		(at 96.52 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d814c37f-b681-460e-bd4a-54eae0764497")
 	)
 	(junction
-		(at 63.5 157.48)
+		(at 78.74 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e78fddb8-c719-43ac-b1ec-3de2bdd10cf5")
 	)
 	(junction
-		(at 127 30.48)
+		(at 142.24 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f35111a2-a7d0-4397-a3d6-dc2145e0f1ae")
 	)
 	(no_connect
-		(at 185.42 119.38)
+		(at 200.66 124.46)
 		(uuid "4adb1371-879e-4126-9591-64aa0e015322")
 	)
 	(no_connect
-		(at 185.42 114.3)
+		(at 200.66 119.38)
 		(uuid "d2440e17-8da5-4bfa-b7c7-249341b33be2")
 	)
 	(wire
 		(pts
-			(xy 119.38 43.18) (xy 191.77 43.18)
+			(xy 134.62 48.26) (xy 207.01 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3619,7 +3631,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 48.26) (xy 191.77 48.26)
+			(xy 142.24 53.34) (xy 207.01 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3629,7 +3641,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 82.55) (xy 63.5 85.09)
+			(xy 78.74 87.63) (xy 78.74 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3639,7 +3651,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 119.38) (xy 81.28 119.38)
+			(xy 91.44 124.46) (xy 96.52 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3649,7 +3661,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 71.12) (xy 81.28 73.66)
+			(xy 96.52 76.2) (xy 96.52 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3659,7 +3671,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 107.95) (xy 81.28 110.49)
+			(xy 96.52 113.03) (xy 96.52 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3669,7 +3681,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 43.18) (xy 81.28 44.45)
+			(xy 96.52 48.26) (xy 96.52 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3679,7 +3691,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 82.55) (xy 92.71 82.55)
+			(xy 96.52 87.63) (xy 107.95 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3689,7 +3701,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 157.48) (xy 63.5 157.48)
+			(xy 74.93 162.56) (xy 78.74 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3699,7 +3711,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 45.72) (xy 191.77 45.72)
+			(xy 204.47 50.8) (xy 207.01 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3709,7 +3721,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 30.48) (xy 127 30.48)
+			(xy 114.3 35.56) (xy 142.24 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3719,7 +3731,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 157.48) (xy 63.5 160.02)
+			(xy 78.74 162.56) (xy 78.74 165.1)
 		)
 		(stroke
 			(width 0)
@@ -3729,7 +3741,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 119.38) (xy 81.28 120.65)
+			(xy 96.52 124.46) (xy 96.52 125.73)
 		)
 		(stroke
 			(width 0)
@@ -3739,7 +3751,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 157.48) (xy 68.58 157.48)
+			(xy 78.74 162.56) (xy 83.82 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3749,7 +3761,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 82.55) (xy 68.58 82.55)
+			(xy 78.74 87.63) (xy 83.82 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3759,7 +3771,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 50.8) (xy 191.77 50.8)
+			(xy 204.47 55.88) (xy 207.01 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3769,7 +3781,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 118.11) (xy 81.28 119.38)
+			(xy 96.52 123.19) (xy 96.52 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3779,7 +3791,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 38.1) (xy 191.77 38.1)
+			(xy 142.24 43.18) (xy 207.01 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3789,7 +3801,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 156.21) (xy 81.28 157.48)
+			(xy 96.52 161.29) (xy 96.52 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3799,7 +3811,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 157.48) (xy 81.28 158.75)
+			(xy 96.52 162.56) (xy 96.52 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3809,7 +3821,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 111.76) (xy 176.53 111.76)
+			(xy 200.66 116.84) (xy 191.77 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3819,7 +3831,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 109.22) (xy 181.61 109.22)
+			(xy 200.66 114.3) (xy 196.85 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3829,7 +3841,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 40.64) (xy 99.06 43.18)
+			(xy 114.3 45.72) (xy 114.3 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3839,7 +3851,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 106.68) (xy 181.61 106.68)
+			(xy 200.66 111.76) (xy 196.85 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3849,7 +3861,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 52.07) (xy 81.28 54.61)
+			(xy 96.52 57.15) (xy 96.52 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3859,7 +3871,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 53.34) (xy 99.06 55.88)
+			(xy 114.3 58.42) (xy 114.3 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3869,7 +3881,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 119.38) (xy 68.58 119.38)
+			(xy 78.74 124.46) (xy 83.82 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3879,7 +3891,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 119.38) (xy 92.71 119.38)
+			(xy 96.52 124.46) (xy 107.95 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3889,7 +3901,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 63.5) (xy 181.61 106.68)
+			(xy 196.85 68.58) (xy 196.85 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3899,7 +3911,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 116.84) (xy 182.88 116.84)
+			(xy 200.66 121.92) (xy 198.12 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3909,7 +3921,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 119.38) (xy 63.5 121.92)
+			(xy 78.74 124.46) (xy 78.74 127)
 		)
 		(stroke
 			(width 0)
@@ -3919,7 +3931,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 43.18) (xy 81.28 43.18)
+			(xy 74.93 48.26) (xy 96.52 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3929,7 +3941,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 55.88) (xy 127 58.42)
+			(xy 142.24 60.96) (xy 142.24 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3939,7 +3951,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 31.75) (xy 81.28 34.29)
+			(xy 96.52 36.83) (xy 96.52 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3949,7 +3961,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 157.48) (xy 81.28 157.48)
+			(xy 91.44 162.56) (xy 96.52 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3959,7 +3971,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 91.44) (xy 81.28 93.98)
+			(xy 96.52 96.52) (xy 96.52 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3969,7 +3981,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 121.92) (xy 182.88 121.92)
+			(xy 200.66 127) (xy 198.12 127)
 		)
 		(stroke
 			(width 0)
@@ -3979,7 +3991,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 30.48) (xy 127 38.1)
+			(xy 142.24 35.56) (xy 142.24 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3989,7 +4001,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 43.18) (xy 99.06 45.72)
+			(xy 114.3 48.26) (xy 114.3 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3999,7 +4011,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 124.46) (xy 181.61 125.73)
+			(xy 196.85 129.54) (xy 196.85 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4009,7 +4021,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 43.18) (xy 119.38 43.18)
+			(xy 128.27 48.26) (xy 134.62 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4019,7 +4031,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 167.64) (xy 63.5 168.91)
+			(xy 78.74 172.72) (xy 78.74 173.99)
 		)
 		(stroke
 			(width 0)
@@ -4029,7 +4041,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 40.64) (xy 191.77 40.64)
+			(xy 204.47 45.72) (xy 207.01 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4039,7 +4051,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 82.55) (xy 102.87 82.55)
+			(xy 115.57 87.63) (xy 118.11 87.63)
 		)
 		(stroke
 			(width 0)
@@ -4049,7 +4061,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 82.55) (xy 81.28 83.82)
+			(xy 96.52 87.63) (xy 96.52 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4059,7 +4071,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 119.38) (xy 63.5 119.38)
+			(xy 74.93 124.46) (xy 78.74 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4069,7 +4081,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 157.48) (xy 92.71 157.48)
+			(xy 96.52 162.56) (xy 107.95 162.56)
 		)
 		(stroke
 			(width 0)
@@ -4079,7 +4091,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 30.48) (xy 99.06 33.02)
+			(xy 114.3 35.56) (xy 114.3 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4089,7 +4101,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 40.64) (xy 119.38 43.18)
+			(xy 134.62 45.72) (xy 134.62 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4099,7 +4111,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 166.37) (xy 81.28 168.91)
+			(xy 96.52 171.45) (xy 96.52 173.99)
 		)
 		(stroke
 			(width 0)
@@ -4109,7 +4121,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 27.94) (xy 127 30.48)
+			(xy 142.24 33.02) (xy 142.24 35.56)
 		)
 		(stroke
 			(width 0)
@@ -4119,7 +4131,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 128.27) (xy 81.28 130.81)
+			(xy 96.52 133.35) (xy 96.52 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4129,7 +4141,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 43.18) (xy 105.41 43.18)
+			(xy 114.3 48.26) (xy 120.65 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4139,7 +4151,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 146.05) (xy 81.28 148.59)
+			(xy 96.52 151.13) (xy 96.52 153.67)
 		)
 		(stroke
 			(width 0)
@@ -4149,7 +4161,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 92.71) (xy 63.5 93.98)
+			(xy 78.74 97.79) (xy 78.74 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4159,7 +4171,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 129.54) (xy 63.5 130.81)
+			(xy 78.74 134.62) (xy 78.74 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4169,7 +4181,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 55.88) (xy 127 48.26)
+			(xy 142.24 60.96) (xy 142.24 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4179,7 +4191,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 124.46) (xy 181.61 124.46)
+			(xy 200.66 129.54) (xy 196.85 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4189,7 +4201,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 63.5) (xy 187.96 63.5)
+			(xy 196.85 68.58) (xy 203.2 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4199,7 +4211,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 157.48) (xy 102.87 157.48)
+			(xy 115.57 162.56) (xy 118.11 162.56)
 		)
 		(stroke
 			(width 0)
@@ -4209,7 +4221,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 119.38) (xy 102.87 119.38)
+			(xy 115.57 124.46) (xy 118.11 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4219,7 +4231,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 82.55) (xy 63.5 82.55)
+			(xy 74.93 87.63) (xy 78.74 87.63)
 		)
 		(stroke
 			(width 0)
@@ -4229,7 +4241,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 55.88) (xy 127 55.88)
+			(xy 114.3 60.96) (xy 142.24 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4239,7 +4251,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 82.55) (xy 81.28 82.55)
+			(xy 91.44 87.63) (xy 96.52 87.63)
 		)
 		(stroke
 			(width 0)
@@ -4249,7 +4261,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 81.28) (xy 81.28 82.55)
+			(xy 96.52 86.36) (xy 96.52 87.63)
 		)
 		(stroke
 			(width 0)
@@ -4259,7 +4271,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 41.91) (xy 81.28 43.18)
+			(xy 96.52 46.99) (xy 96.52 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4269,7 +4281,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 109.22) (xy 181.61 106.68)
+			(xy 196.85 114.3) (xy 196.85 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4279,7 +4291,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 43.18) (xy 99.06 43.18)
+			(xy 96.52 48.26) (xy 114.3 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4288,7 +4300,7 @@
 		(uuid "ff5fc830-9e22-4045-b71a-f82a28904646")
 	)
 	(label "D2SENSE"
-		(at 119.38 40.64 90)
+		(at 134.62 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4298,7 +4310,7 @@
 		(uuid "192bbbf8-ed1d-4e5b-a759-a16a7c60896b")
 	)
 	(label "D1SENSE"
-		(at 102.87 82.55 0)
+		(at 118.11 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4308,7 +4320,7 @@
 		(uuid "261d97df-f000-40b6-bd0f-9a2639d0051c")
 	)
 	(label "D3SENSE"
-		(at 127 27.94 90)
+		(at 142.24 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4318,7 +4330,7 @@
 		(uuid "71e31ab2-07e4-47b7-9e7d-9f06bcf45249")
 	)
 	(label "D3SENSE"
-		(at 102.87 157.48 0)
+		(at 118.11 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4328,7 +4340,7 @@
 		(uuid "910910d8-c4df-4e52-aa9a-9de8d2cd3bf9")
 	)
 	(label "D2SENSE"
-		(at 182.88 116.84 180)
+		(at 198.12 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4338,7 +4350,7 @@
 		(uuid "94022e32-1319-477b-8005-1ef21f5f1953")
 	)
 	(label "D2SENSE"
-		(at 102.87 119.38 0)
+		(at 118.11 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4348,7 +4360,7 @@
 		(uuid "987653f5-c831-431e-a1bb-40febd50a718")
 	)
 	(label "D1SENSE"
-		(at 182.88 121.92 180)
+		(at 198.12 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4358,7 +4370,7 @@
 		(uuid "e1c4cc41-6b7b-477d-b081-511c076aa189")
 	)
 	(label "D1SENSE"
-		(at 127 58.42 270)
+		(at 142.24 63.5 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4369,7 +4381,7 @@
 	)
 	(hierarchical_label "SENS1_OUT"
 		(shape output)
-		(at 59.69 82.55 180)
+		(at 74.93 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4380,7 +4392,7 @@
 	)
 	(hierarchical_label "SENSOR_POWER"
 		(shape input)
-		(at 59.69 43.18 180)
+		(at 74.93 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4391,7 +4403,7 @@
 	)
 	(hierarchical_label "SENS3_OUT"
 		(shape output)
-		(at 59.69 157.48 180)
+		(at 74.93 162.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4402,7 +4414,7 @@
 	)
 	(hierarchical_label "SENS2_OUT"
 		(shape output)
-		(at 59.69 119.38 180)
+		(at 74.93 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4413,7 +4425,7 @@
 	)
 	(hierarchical_label "VBAT_IN"
 		(shape input)
-		(at 187.96 63.5 0)
+		(at 203.2 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4424,7 +4436,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 81.28 168.91 0)
+		(at 96.52 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4435,7 +4447,7 @@
 		(fields_autoplaced yes)
 		(uuid "125e5347-d98f-4a63-9c8d-6e691065ed1b")
 		(property "Reference" "#PWR011"
-			(at 81.28 175.26 0)
+			(at 96.52 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4446,7 +4458,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 81.28 172.72 0)
+			(at 96.52 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4456,7 +4468,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 168.91 0)
+			(at 96.52 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,7 +4479,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 168.91 0)
+			(at 96.52 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4478,7 +4490,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 81.28 168.91 0)
+			(at 96.52 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4502,7 +4514,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 181.61 125.73 0)
+		(at 196.85 130.81 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4514,7 +4526,7 @@
 		(fields_autoplaced yes)
 		(uuid "12a7dda5-d099-4cac-9804-34214219e289")
 		(property "Reference" "#PWR013"
-			(at 181.61 132.08 0)
+			(at 196.85 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4525,7 +4537,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 181.61 129.54 0)
+			(at 196.85 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4535,7 +4547,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 181.61 125.73 0)
+			(at 196.85 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4546,7 +4558,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 125.73 0)
+			(at 196.85 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4557,7 +4569,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 181.61 125.73 0)
+			(at 196.85 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4581,7 +4593,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 189.23 50.8 270)
+		(at 204.47 55.88 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4592,7 +4604,7 @@
 		(fields_autoplaced yes)
 		(uuid "135780e4-2fcc-44e6-8447-2fbbc3a8afa6")
 		(property "Reference" "#PWR016"
-			(at 182.88 50.8 0)
+			(at 198.12 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4603,7 +4615,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 185.42 50.7999 90)
+			(at 200.66 55.8799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4614,7 +4626,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 50.8 0)
+			(at 204.47 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4625,7 +4637,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 50.8 0)
+			(at 204.47 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4636,7 +4648,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 189.23 50.8 0)
+			(at 204.47 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4660,7 +4672,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 63.5 163.83 180)
+		(at 78.74 168.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4671,7 +4683,7 @@
 		(fields_autoplaced yes)
 		(uuid "1786f9b6-2e52-423a-827d-56548668ba0d")
 		(property "Reference" "C3"
-			(at 67.31 162.5599 0)
+			(at 82.55 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4682,7 +4694,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 67.31 165.0999 0)
+			(at 82.55 170.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4693,7 +4705,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 62.5348 160.02 0)
+			(at 77.7748 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4704,7 +4716,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 163.83 0)
+			(at 78.74 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4715,7 +4727,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 63.5 163.83 0)
+			(at 78.74 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4726,7 +4738,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 63.5 163.83 0)
+			(at 78.74 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4737,7 +4749,7 @@
 			)
 		)
 		(property "MPN" "CC0805KRX7R8BB104"
-			(at 63.5 163.83 0)
+			(at 78.74 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4764,7 +4776,7 @@
 	)
 	(symbol
 		(lib_id "symbols:Conn_DEGSON_01x02_Pin")
-		(at 196.85 48.26 0)
+		(at 212.09 53.34 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4776,7 +4788,7 @@
 		(fields_autoplaced yes)
 		(uuid "1bb2aa08-f89d-498b-9ad6-f98fc9515392")
 		(property "Reference" "J4"
-			(at 198.12 48.2599 0)
+			(at 213.36 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4787,7 +4799,7 @@
 			)
 		)
 		(property "Value" "Conn_DEGSON_01x02_Pin"
-			(at 198.12 50.7999 0)
+			(at 213.36 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4798,7 +4810,7 @@
 			)
 		)
 		(property "Footprint" "footprints:DEGSON_DG390-5.0-02P_1x02_P5.0mm_Vertical"
-			(at 196.85 48.26 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4809,7 +4821,7 @@
 			)
 		)
 		(property "Datasheet" "kicad-embed://DG390-5.0-XXP-1Y-00A&Z(H).pdf"
-			(at 196.85 48.26 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4820,7 +4832,7 @@
 			)
 		)
 		(property "Description" "Push-in connector horizontal, single row, 01x02, script generated"
-			(at 196.85 48.26 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4831,7 +4843,7 @@
 			)
 		)
 		(property "Manufacturer" "NINGBO DEGSON ELECTRICAL CO.,LTD."
-			(at 196.85 48.26 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4842,7 +4854,7 @@
 			)
 		)
 		(property "MPN" "DG390-5.0-02P"
-			(at 196.85 48.26 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4869,7 +4881,7 @@
 	)
 	(symbol
 		(lib_id "Diode:MBR0580")
-		(at 81.28 48.26 270)
+		(at 96.52 53.34 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4880,7 +4892,7 @@
 		(fields_autoplaced yes)
 		(uuid "27aef4fc-e3fa-4eb0-b67d-def0e20d7513")
 		(property "Reference" "D2"
-			(at 83.82 46.6724 90)
+			(at 99.06 51.7524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4891,7 +4903,7 @@
 			)
 		)
 		(property "Value" "MBR0580"
-			(at 83.82 49.2124 90)
+			(at 99.06 54.2924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4902,7 +4914,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 76.835 48.26 0)
+			(at 92.075 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4913,7 +4925,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.mccsemi.com/up_pdf/MBR0520~MBR0580(SOD123).pdf"
-			(at 81.28 48.26 0)
+			(at 96.52 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4924,7 +4936,7 @@
 			)
 		)
 		(property "Description" "80V 0.5A Schottky Power Rectifier Diode, SOD-123"
-			(at 81.28 48.26 0)
+			(at 96.52 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4935,7 +4947,7 @@
 			)
 		)
 		(property "Manufacturer" "MCC"
-			(at 81.28 48.26 90)
+			(at 96.52 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4946,7 +4958,7 @@
 			)
 		)
 		(property "MPN" "MBR0580"
-			(at 81.28 48.26 90)
+			(at 96.52 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4973,7 +4985,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 63.5 88.9 180)
+		(at 78.74 93.98 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4984,7 +4996,7 @@
 		(fields_autoplaced yes)
 		(uuid "2adb38af-d5d6-486b-9a9d-82dc379446fd")
 		(property "Reference" "C1"
-			(at 67.31 87.6299 0)
+			(at 82.55 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4995,7 +5007,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 67.31 90.1699 0)
+			(at 82.55 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5006,7 +5018,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 62.5348 85.09 0)
+			(at 77.7748 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5017,7 +5029,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 88.9 0)
+			(at 78.74 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5028,7 +5040,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 63.5 88.9 0)
+			(at 78.74 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5039,7 +5051,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 63.5 88.9 0)
+			(at 78.74 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5050,7 +5062,7 @@
 			)
 		)
 		(property "MPN" "CC0805KRX7R8BB104"
-			(at 63.5 88.9 0)
+			(at 78.74 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5077,7 +5089,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 96.52 82.55 90)
+		(at 111.76 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5088,7 +5100,7 @@
 		(fields_autoplaced yes)
 		(uuid "2d0c0531-5020-4912-a8fe-0d193a260bc1")
 		(property "Reference" "R4"
-			(at 96.52 76.2 90)
+			(at 111.76 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5098,7 +5110,7 @@
 			)
 		)
 		(property "Value" "4k7"
-			(at 96.52 78.74 90)
+			(at 111.76 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5108,7 +5120,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 96.52 84.328 90)
+			(at 111.76 89.408 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5119,7 +5131,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 82.55 0)
+			(at 111.76 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5130,7 +5142,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 96.52 82.55 0)
+			(at 111.76 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5141,7 +5153,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 96.52 82.55 90)
+			(at 111.76 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5152,7 +5164,7 @@
 			)
 		)
 		(property "MPN" "RC0805JR-074K7L"
-			(at 96.52 82.55 90)
+			(at 111.76 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5179,7 +5191,7 @@
 	)
 	(symbol
 		(lib_id "Diode:MBR0580")
-		(at 81.28 38.1 270)
+		(at 96.52 43.18 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5190,7 +5202,7 @@
 		(fields_autoplaced yes)
 		(uuid "37f727c0-14fc-40f6-8da2-1befd4773e20")
 		(property "Reference" "D1"
-			(at 83.82 36.5124 90)
+			(at 99.06 41.5924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5201,7 +5213,7 @@
 			)
 		)
 		(property "Value" "MBR0580"
-			(at 83.82 39.0524 90)
+			(at 99.06 44.1324 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5212,7 +5224,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 76.835 38.1 0)
+			(at 92.075 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5223,7 +5235,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.mccsemi.com/up_pdf/MBR0520~MBR0580(SOD123).pdf"
-			(at 81.28 38.1 0)
+			(at 96.52 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5234,7 +5246,7 @@
 			)
 		)
 		(property "Description" "80V 0.5A Schottky Power Rectifier Diode, SOD-123"
-			(at 81.28 38.1 0)
+			(at 96.52 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5245,7 +5257,7 @@
 			)
 		)
 		(property "Manufacturer" "MCC"
-			(at 81.28 38.1 90)
+			(at 96.52 43.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5256,7 +5268,7 @@
 			)
 		)
 		(property "MPN" "MBR0580"
-			(at 81.28 38.1 90)
+			(at 96.52 43.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5283,7 +5295,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 189.23 45.72 270)
+		(at 204.47 50.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5294,7 +5306,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f7d82a2-b8a8-4c1a-a010-1edd181c7c18")
 		(property "Reference" "#PWR015"
-			(at 182.88 45.72 0)
+			(at 198.12 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5305,7 +5317,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 185.42 45.7199 90)
+			(at 200.66 50.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5316,7 +5328,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 45.72 0)
+			(at 204.47 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5327,7 +5339,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 45.72 0)
+			(at 204.47 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5338,7 +5350,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 189.23 45.72 0)
+			(at 204.47 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5362,7 +5374,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 81.28 93.98 0)
+		(at 96.52 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5373,7 +5385,7 @@
 		(fields_autoplaced yes)
 		(uuid "46a0257f-aec7-473b-bf8d-33bd78207995")
 		(property "Reference" "#PWR07"
-			(at 81.28 100.33 0)
+			(at 96.52 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5384,7 +5396,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 81.28 97.79 0)
+			(at 96.52 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5394,7 +5406,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 93.98 0)
+			(at 96.52 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5405,7 +5417,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 93.98 0)
+			(at 96.52 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5416,7 +5428,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 81.28 93.98 0)
+			(at 96.52 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5440,7 +5452,7 @@
 	)
 	(symbol
 		(lib_id "symbols:Conn_DEGSON_01x02_Pin")
-		(at 196.85 38.1 0)
+		(at 212.09 43.18 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5452,7 +5464,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f820025-cf5a-4519-8f07-2de64abe499e")
 		(property "Reference" "J2"
-			(at 198.12 38.0999 0)
+			(at 213.36 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5463,7 +5475,7 @@
 			)
 		)
 		(property "Value" "Conn_DEGSON_01x02_Pin"
-			(at 198.12 40.6399 0)
+			(at 213.36 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5474,7 +5486,7 @@
 			)
 		)
 		(property "Footprint" "footprints:DEGSON_DG390-5.0-02P_1x02_P5.0mm_Vertical"
-			(at 196.85 38.1 0)
+			(at 212.09 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5485,7 +5497,7 @@
 			)
 		)
 		(property "Datasheet" "kicad-embed://DG390-5.0-XXP-1Y-00A&Z(H).pdf"
-			(at 196.85 38.1 0)
+			(at 212.09 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5496,7 +5508,7 @@
 			)
 		)
 		(property "Description" "Push-in connector horizontal, single row, 01x02, script generated"
-			(at 196.85 38.1 0)
+			(at 212.09 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5507,7 +5519,7 @@
 			)
 		)
 		(property "Manufacturer" "NINGBO DEGSON ELECTRICAL CO.,LTD."
-			(at 196.85 38.1 0)
+			(at 212.09 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5518,7 +5530,7 @@
 			)
 		)
 		(property "MPN" "DG390-5.0-02P"
-			(at 196.85 38.1 0)
+			(at 212.09 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5545,7 +5557,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 96.52 119.38 90)
+		(at 111.76 124.46 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5556,7 +5568,7 @@
 		(fields_autoplaced yes)
 		(uuid "4ff1940e-eead-4852-9203-4ee3d91ed6f0")
 		(property "Reference" "R5"
-			(at 96.52 113.03 90)
+			(at 111.76 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5566,7 +5578,7 @@
 			)
 		)
 		(property "Value" "4k7"
-			(at 96.52 115.57 90)
+			(at 111.76 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5576,7 +5588,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 96.52 121.158 90)
+			(at 111.76 126.238 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5587,7 +5599,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 119.38 0)
+			(at 111.76 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5598,7 +5610,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 96.52 119.38 0)
+			(at 111.76 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5609,7 +5621,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 96.52 119.38 90)
+			(at 111.76 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5620,7 +5632,7 @@
 			)
 		)
 		(property "MPN" "RC0805JR-074K7L"
-			(at 96.52 119.38 90)
+			(at 111.76 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5647,7 +5659,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 81.28 130.81 0)
+		(at 96.52 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5658,7 +5670,7 @@
 		(fields_autoplaced yes)
 		(uuid "535291e6-a9c0-4a6b-b0ce-6f89581e5591")
 		(property "Reference" "#PWR09"
-			(at 81.28 137.16 0)
+			(at 96.52 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5669,7 +5681,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 81.28 134.62 0)
+			(at 96.52 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5679,7 +5691,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 130.81 0)
+			(at 96.52 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5690,7 +5702,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 130.81 0)
+			(at 96.52 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5701,7 +5713,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 81.28 130.81 0)
+			(at 96.52 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5725,7 +5737,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 81.28 31.75 0)
+		(at 96.52 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5735,7 +5747,7 @@
 		(dnp no)
 		(uuid "63eebc22-a883-48dc-accb-497b9b29938b")
 		(property "Reference" "#PWR04"
-			(at 81.28 35.56 0)
+			(at 96.52 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5746,7 +5758,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 78.232 27.686 0)
+			(at 93.472 32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5757,7 +5769,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 31.75 0)
+			(at 96.52 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5768,7 +5780,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 31.75 0)
+			(at 96.52 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5779,7 +5791,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 81.28 31.75 0)
+			(at 96.52 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5803,7 +5815,7 @@
 	)
 	(symbol
 		(lib_id "symbols:8P8C_DS1134")
-		(at 195.58 116.84 0)
+		(at 210.82 121.92 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5815,7 +5827,7 @@
 		(fields_autoplaced yes)
 		(uuid "655218b4-be99-492d-9a37-3203e890bb60")
 		(property "Reference" "J1"
-			(at 195.58 99.06 0)
+			(at 210.82 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5825,7 +5837,7 @@
 			)
 		)
 		(property "Value" "DS1134-S80BPX"
-			(at 195.58 101.6 0)
+			(at 210.82 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5835,7 +5847,7 @@
 			)
 		)
 		(property "Footprint" "footprints:RJ45_DS1134-8P8CX_Horizontal"
-			(at 195.58 116.205 90)
+			(at 210.82 121.285 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5846,7 +5858,7 @@
 			)
 		)
 		(property "Datasheet" "https://en.connfly.com/static/upload/file/pdf/DS1134.pdf"
-			(at 195.58 116.205 90)
+			(at 210.82 121.285 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5857,7 +5869,7 @@
 			)
 		)
 		(property "Description" "RJ connector, 8P8C (8 positions 8 connected), RJ31/RJ32/RJ33/RJ34/RJ35/RJ41/RJ45/RJ49/RJ61"
-			(at 195.58 116.84 0)
+			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5868,7 +5880,7 @@
 			)
 		)
 		(property "Manufacturer" "CONNFLY ELECTRONIC CO. LTD"
-			(at 195.58 116.84 0)
+			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5879,7 +5891,7 @@
 			)
 		)
 		(property "MPN" "DS1134-S80BPX"
-			(at 195.58 116.84 0)
+			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5924,7 +5936,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 63.5 93.98 0)
+		(at 78.74 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5935,7 +5947,7 @@
 		(fields_autoplaced yes)
 		(uuid "661c8de4-eb24-4f40-99c4-8210c496a644")
 		(property "Reference" "#PWR01"
-			(at 63.5 100.33 0)
+			(at 78.74 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5946,7 +5958,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 63.5 97.79 0)
+			(at 78.74 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5956,7 +5968,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 93.98 0)
+			(at 78.74 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5967,7 +5979,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 93.98 0)
+			(at 78.74 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5978,7 +5990,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 63.5 93.98 0)
+			(at 78.74 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6002,7 +6014,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 176.53 111.76 270)
+		(at 191.77 116.84 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6014,7 +6026,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e167978-daed-4283-9fea-58110803f362")
 		(property "Reference" "#PWR012"
-			(at 170.18 111.76 0)
+			(at 185.42 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6025,7 +6037,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 172.72 111.7599 90)
+			(at 187.96 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6036,7 +6048,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 111.76 0)
+			(at 191.77 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6047,7 +6059,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 111.76 0)
+			(at 191.77 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6058,7 +6070,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 176.53 111.76 0)
+			(at 191.77 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6082,7 +6094,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 63.5 168.91 0)
+		(at 78.74 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6093,7 +6105,7 @@
 		(fields_autoplaced yes)
 		(uuid "8ffdabcc-f720-4c90-b39e-65734656c1b2")
 		(property "Reference" "#PWR03"
-			(at 63.5 175.26 0)
+			(at 78.74 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6104,7 +6116,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 63.5 172.72 0)
+			(at 78.74 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6114,7 +6126,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 168.91 0)
+			(at 78.74 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6125,7 +6137,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 168.91 0)
+			(at 78.74 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6136,7 +6148,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 63.5 168.91 0)
+			(at 78.74 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6160,7 +6172,7 @@
 	)
 	(symbol
 		(lib_id "Diode:MBR0580")
-		(at 81.28 162.56 270)
+		(at 96.52 167.64 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6171,7 +6183,7 @@
 		(fields_autoplaced yes)
 		(uuid "9a4998bc-3942-4626-9408-8418aa02d5c7")
 		(property "Reference" "D8"
-			(at 83.82 160.9724 90)
+			(at 99.06 166.0524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6182,7 +6194,7 @@
 			)
 		)
 		(property "Value" "MBR0580"
-			(at 83.82 163.5124 90)
+			(at 99.06 168.5924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6193,7 +6205,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 76.835 162.56 0)
+			(at 92.075 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6204,7 +6216,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.mccsemi.com/up_pdf/MBR0520~MBR0580(SOD123).pdf"
-			(at 81.28 162.56 0)
+			(at 96.52 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6215,7 +6227,7 @@
 			)
 		)
 		(property "Description" "80V 0.5A Schottky Power Rectifier Diode, SOD-123"
-			(at 81.28 162.56 0)
+			(at 96.52 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6226,7 +6238,7 @@
 			)
 		)
 		(property "Manufacturer" "MCC"
-			(at 81.28 162.56 90)
+			(at 96.52 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6237,7 +6249,7 @@
 			)
 		)
 		(property "MPN" "MBR0580"
-			(at 81.28 162.56 90)
+			(at 96.52 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6264,7 +6276,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 81.28 107.95 0)
+		(at 96.52 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6274,7 +6286,7 @@
 		(dnp no)
 		(uuid "9d58e74a-2907-480b-9e62-853d230159ab")
 		(property "Reference" "#PWR08"
-			(at 81.28 111.76 0)
+			(at 96.52 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6285,7 +6297,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 78.232 103.886 0)
+			(at 93.472 108.966 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6296,7 +6308,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 107.95 0)
+			(at 96.52 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6307,7 +6319,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 107.95 0)
+			(at 96.52 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6318,7 +6330,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 81.28 107.95 0)
+			(at 96.52 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6342,7 +6354,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 99.06 36.83 0)
+		(at 114.3 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6353,7 +6365,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ee6f518-0c32-4daf-85fe-e494f8cc5ffc")
 		(property "Reference" "R7"
-			(at 101.6 35.5599 0)
+			(at 116.84 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6364,7 +6376,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 101.6 38.0999 0)
+			(at 116.84 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6375,7 +6387,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 97.282 36.83 90)
+			(at 112.522 41.91 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6386,7 +6398,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 36.83 0)
+			(at 114.3 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6397,7 +6409,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 99.06 36.83 0)
+			(at 114.3 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6408,7 +6420,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 99.06 36.83 0)
+			(at 114.3 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6419,7 +6431,7 @@
 			)
 		)
 		(property "MPN" "RC0805FR-0710KL"
-			(at 99.06 36.83 0)
+			(at 114.3 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6446,7 +6458,7 @@
 	)
 	(symbol
 		(lib_id "Diode:MBR0580")
-		(at 81.28 152.4 270)
+		(at 96.52 157.48 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6457,7 +6469,7 @@
 		(fields_autoplaced yes)
 		(uuid "a5836512-4130-47bc-8d4e-ade39aadcdb0")
 		(property "Reference" "D7"
-			(at 83.82 150.8124 90)
+			(at 99.06 155.8924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6468,7 +6480,7 @@
 			)
 		)
 		(property "Value" "MBR0580"
-			(at 83.82 153.3524 90)
+			(at 99.06 158.4324 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6479,7 +6491,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 76.835 152.4 0)
+			(at 92.075 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6490,7 +6502,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.mccsemi.com/up_pdf/MBR0520~MBR0580(SOD123).pdf"
-			(at 81.28 152.4 0)
+			(at 96.52 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6501,7 +6513,7 @@
 			)
 		)
 		(property "Description" "80V 0.5A Schottky Power Rectifier Diode, SOD-123"
-			(at 81.28 152.4 0)
+			(at 96.52 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6512,7 +6524,7 @@
 			)
 		)
 		(property "Manufacturer" "MCC"
-			(at 81.28 152.4 90)
+			(at 96.52 157.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6523,7 +6535,7 @@
 			)
 		)
 		(property "MPN" "MBR0580"
-			(at 81.28 152.4 90)
+			(at 96.52 157.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6550,7 +6562,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 99.06 49.53 0)
+		(at 114.3 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6561,7 +6573,7 @@
 		(fields_autoplaced yes)
 		(uuid "a66a3986-b95b-4f83-b8e5-6ce77836c266")
 		(property "Reference" "R8"
-			(at 101.6 48.2599 0)
+			(at 116.84 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6572,7 +6584,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 101.6 50.7999 0)
+			(at 116.84 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6583,7 +6595,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 97.282 49.53 90)
+			(at 112.522 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6594,7 +6606,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 49.53 0)
+			(at 114.3 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6605,7 +6617,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 99.06 49.53 0)
+			(at 114.3 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6616,7 +6628,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 99.06 49.53 0)
+			(at 114.3 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6627,7 +6639,7 @@
 			)
 		)
 		(property "MPN" "RC0805FR-0710KL"
-			(at 99.06 49.53 0)
+			(at 114.3 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6654,7 +6666,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 72.39 157.48 90)
+		(at 87.63 162.56 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6665,7 +6677,7 @@
 		(fields_autoplaced yes)
 		(uuid "a8ea0472-326d-4f6c-8bcd-8bb8bb0c7acd")
 		(property "Reference" "R3"
-			(at 72.39 151.13 90)
+			(at 87.63 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6675,7 +6687,7 @@
 			)
 		)
 		(property "Value" "150k"
-			(at 72.39 153.67 90)
+			(at 87.63 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6685,7 +6697,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 72.39 159.258 90)
+			(at 87.63 164.338 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6696,7 +6708,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 157.48 0)
+			(at 87.63 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6707,7 +6719,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 72.39 157.48 0)
+			(at 87.63 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6718,7 +6730,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 72.39 157.48 90)
+			(at 87.63 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6729,7 +6741,7 @@
 			)
 		)
 		(property "MPN" "RC0805JR-07150KL"
-			(at 72.39 157.48 90)
+			(at 87.63 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6756,7 +6768,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 81.28 146.05 0)
+		(at 96.52 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6766,7 +6778,7 @@
 		(dnp no)
 		(uuid "b43d8481-6c25-4547-b193-e5f8a4d0446f")
 		(property "Reference" "#PWR010"
-			(at 81.28 149.86 0)
+			(at 96.52 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6777,7 +6789,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 78.232 141.986 0)
+			(at 93.472 147.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6788,7 +6800,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 146.05 0)
+			(at 96.52 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6799,7 +6811,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 146.05 0)
+			(at 96.52 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6810,7 +6822,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 81.28 146.05 0)
+			(at 96.52 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6834,7 +6846,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 63.5 125.73 180)
+		(at 78.74 130.81 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6845,7 +6857,7 @@
 		(fields_autoplaced yes)
 		(uuid "b71a5dd1-d016-4174-8cd8-86b767ecb824")
 		(property "Reference" "C2"
-			(at 67.31 124.4599 0)
+			(at 82.55 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6856,7 +6868,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 67.31 126.9999 0)
+			(at 82.55 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6867,7 +6879,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 62.5348 121.92 0)
+			(at 77.7748 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6878,7 +6890,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 125.73 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6889,7 +6901,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 63.5 125.73 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6900,7 +6912,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 63.5 125.73 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6911,7 +6923,7 @@
 			)
 		)
 		(property "MPN" "CC0805KRX7R8BB104"
-			(at 63.5 125.73 0)
+			(at 78.74 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6938,7 +6950,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 81.28 54.61 0)
+		(at 96.52 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6949,7 +6961,7 @@
 		(fields_autoplaced yes)
 		(uuid "c4d8cdb9-3e2f-4004-99af-9f5d520c37a5")
 		(property "Reference" "#PWR05"
-			(at 81.28 60.96 0)
+			(at 96.52 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6960,7 +6972,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 81.28 58.42 0)
+			(at 96.52 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6970,7 +6982,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 54.61 0)
+			(at 96.52 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6981,7 +6993,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 54.61 0)
+			(at 96.52 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6992,7 +7004,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 81.28 54.61 0)
+			(at 96.52 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7016,7 +7028,7 @@
 	)
 	(symbol
 		(lib_id "Diode:MBR0580")
-		(at 81.28 77.47 270)
+		(at 96.52 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7027,7 +7039,7 @@
 		(fields_autoplaced yes)
 		(uuid "c53434f8-d7e6-473d-b5c2-bb622801d239")
 		(property "Reference" "D3"
-			(at 83.82 75.8824 90)
+			(at 99.06 80.9624 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7038,7 +7050,7 @@
 			)
 		)
 		(property "Value" "MBR0580"
-			(at 83.82 78.4224 90)
+			(at 99.06 83.5024 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7049,7 +7061,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 76.835 77.47 0)
+			(at 92.075 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7060,7 +7072,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.mccsemi.com/up_pdf/MBR0520~MBR0580(SOD123).pdf"
-			(at 81.28 77.47 0)
+			(at 96.52 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7071,7 +7083,7 @@
 			)
 		)
 		(property "Description" "80V 0.5A Schottky Power Rectifier Diode, SOD-123"
-			(at 81.28 77.47 0)
+			(at 96.52 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7082,7 +7094,7 @@
 			)
 		)
 		(property "Manufacturer" "MCC"
-			(at 81.28 77.47 90)
+			(at 96.52 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7093,7 +7105,7 @@
 			)
 		)
 		(property "MPN" "MBR0580"
-			(at 81.28 77.47 90)
+			(at 96.52 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7120,7 +7132,7 @@
 	)
 	(symbol
 		(lib_id "Diode:MBR0580")
-		(at 81.28 114.3 270)
+		(at 96.52 119.38 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7131,7 +7143,7 @@
 		(fields_autoplaced yes)
 		(uuid "c54be595-4638-49c5-9402-f7cf24e9339b")
 		(property "Reference" "D5"
-			(at 83.82 112.7124 90)
+			(at 99.06 117.7924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7142,7 +7154,7 @@
 			)
 		)
 		(property "Value" "MBR0580"
-			(at 83.82 115.2524 90)
+			(at 99.06 120.3324 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7153,7 +7165,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 76.835 114.3 0)
+			(at 92.075 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7164,7 +7176,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.mccsemi.com/up_pdf/MBR0520~MBR0580(SOD123).pdf"
-			(at 81.28 114.3 0)
+			(at 96.52 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7175,7 +7187,7 @@
 			)
 		)
 		(property "Description" "80V 0.5A Schottky Power Rectifier Diode, SOD-123"
-			(at 81.28 114.3 0)
+			(at 96.52 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7186,7 +7198,7 @@
 			)
 		)
 		(property "Manufacturer" "MCC"
-			(at 81.28 114.3 90)
+			(at 96.52 119.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7197,7 +7209,7 @@
 			)
 		)
 		(property "MPN" "MBR0580"
-			(at 81.28 114.3 90)
+			(at 96.52 119.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7224,7 +7236,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 63.5 130.81 0)
+		(at 78.74 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7235,7 +7247,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc6d35b1-9a03-4972-be4c-d4781f38a1ce")
 		(property "Reference" "#PWR02"
-			(at 63.5 137.16 0)
+			(at 78.74 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7246,7 +7258,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 63.5 134.62 0)
+			(at 78.74 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7256,7 +7268,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 130.81 0)
+			(at 78.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7267,7 +7279,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 130.81 0)
+			(at 78.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7278,7 +7290,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 63.5 130.81 0)
+			(at 78.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7302,7 +7314,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 43.18 90)
+		(at 124.46 48.26 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7313,7 +7325,7 @@
 		(fields_autoplaced yes)
 		(uuid "d202ab6c-220a-4ee2-8248-5ae8f6acfc9f")
 		(property "Reference" "R9"
-			(at 109.22 36.83 90)
+			(at 124.46 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7323,7 +7335,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 109.22 39.37 90)
+			(at 124.46 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7333,7 +7345,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 109.22 44.958 90)
+			(at 124.46 50.038 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7344,7 +7356,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 43.18 0)
+			(at 124.46 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7355,7 +7367,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 43.18 0)
+			(at 124.46 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7366,7 +7378,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 109.22 43.18 90)
+			(at 124.46 48.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7377,7 +7389,7 @@
 			)
 		)
 		(property "MPN" "RC0805FR-0710KL"
-			(at 109.22 43.18 90)
+			(at 124.46 48.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7404,7 +7416,7 @@
 	)
 	(symbol
 		(lib_id "Diode:MBR0580")
-		(at 81.28 124.46 270)
+		(at 96.52 129.54 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7415,7 +7427,7 @@
 		(fields_autoplaced yes)
 		(uuid "d4aa8db2-a378-44bf-bf7c-2eb573324438")
 		(property "Reference" "D6"
-			(at 83.82 122.8724 90)
+			(at 99.06 127.9524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7426,7 +7438,7 @@
 			)
 		)
 		(property "Value" "MBR0580"
-			(at 83.82 125.4124 90)
+			(at 99.06 130.4924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7437,7 +7449,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 76.835 124.46 0)
+			(at 92.075 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7448,7 +7460,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.mccsemi.com/up_pdf/MBR0520~MBR0580(SOD123).pdf"
-			(at 81.28 124.46 0)
+			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7459,7 +7471,7 @@
 			)
 		)
 		(property "Description" "80V 0.5A Schottky Power Rectifier Diode, SOD-123"
-			(at 81.28 124.46 0)
+			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7470,7 +7482,7 @@
 			)
 		)
 		(property "Manufacturer" "MCC"
-			(at 81.28 124.46 90)
+			(at 96.52 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7481,7 +7493,7 @@
 			)
 		)
 		(property "MPN" "MBR0580"
-			(at 81.28 124.46 90)
+			(at 96.52 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7508,7 +7520,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 96.52 157.48 90)
+		(at 111.76 162.56 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7519,7 +7531,7 @@
 		(fields_autoplaced yes)
 		(uuid "d89b97da-27ae-420d-983d-1386a42a4843")
 		(property "Reference" "R6"
-			(at 96.52 151.13 90)
+			(at 111.76 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7529,7 +7541,7 @@
 			)
 		)
 		(property "Value" "4k7"
-			(at 96.52 153.67 90)
+			(at 111.76 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7539,7 +7551,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 96.52 159.258 90)
+			(at 111.76 164.338 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7550,7 +7562,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 157.48 0)
+			(at 111.76 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7561,7 +7573,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 96.52 157.48 0)
+			(at 111.76 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7572,7 +7584,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 96.52 157.48 90)
+			(at 111.76 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7583,7 +7595,7 @@
 			)
 		)
 		(property "MPN" "RC0805JR-074K7L"
-			(at 96.52 157.48 90)
+			(at 111.76 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7610,7 +7622,7 @@
 	)
 	(symbol
 		(lib_id "Diode:MBR0580")
-		(at 81.28 87.63 270)
+		(at 96.52 92.71 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7621,7 +7633,7 @@
 		(fields_autoplaced yes)
 		(uuid "d99e8352-dae8-47b6-a107-5267fe0f99b8")
 		(property "Reference" "D4"
-			(at 83.82 86.0424 90)
+			(at 99.06 91.1224 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7632,7 +7644,7 @@
 			)
 		)
 		(property "Value" "MBR0580"
-			(at 83.82 88.5824 90)
+			(at 99.06 93.6624 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7643,7 +7655,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 76.835 87.63 0)
+			(at 92.075 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7654,7 +7666,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.mccsemi.com/up_pdf/MBR0520~MBR0580(SOD123).pdf"
-			(at 81.28 87.63 0)
+			(at 96.52 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7665,7 +7677,7 @@
 			)
 		)
 		(property "Description" "80V 0.5A Schottky Power Rectifier Diode, SOD-123"
-			(at 81.28 87.63 0)
+			(at 96.52 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7676,7 +7688,7 @@
 			)
 		)
 		(property "Manufacturer" "MCC"
-			(at 81.28 87.63 90)
+			(at 96.52 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7687,7 +7699,7 @@
 			)
 		)
 		(property "MPN" "MBR0580"
-			(at 81.28 87.63 90)
+			(at 96.52 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7714,7 +7726,7 @@
 	)
 	(symbol
 		(lib_id "symbols:Conn_DEGSON_01x02_Pin")
-		(at 196.85 43.18 0)
+		(at 212.09 48.26 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7726,7 +7738,7 @@
 		(fields_autoplaced yes)
 		(uuid "e2241fd8-fb4e-49fd-bf2f-5f510a366b8e")
 		(property "Reference" "J3"
-			(at 198.12 43.1799 0)
+			(at 213.36 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7737,7 +7749,7 @@
 			)
 		)
 		(property "Value" "Conn_DEGSON_01x02_Pin"
-			(at 198.12 45.7199 0)
+			(at 213.36 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7748,7 +7760,7 @@
 			)
 		)
 		(property "Footprint" "footprints:DEGSON_DG390-5.0-02P_1x02_P5.0mm_Vertical"
-			(at 196.85 43.18 0)
+			(at 212.09 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7759,7 +7771,7 @@
 			)
 		)
 		(property "Datasheet" "kicad-embed://DG390-5.0-XXP-1Y-00A&Z(H).pdf"
-			(at 196.85 43.18 0)
+			(at 212.09 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7770,7 +7782,7 @@
 			)
 		)
 		(property "Description" "Push-in connector horizontal, single row, 01x02, script generated"
-			(at 196.85 43.18 0)
+			(at 212.09 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7781,7 +7793,7 @@
 			)
 		)
 		(property "Manufacturer" "NINGBO DEGSON ELECTRICAL CO.,LTD."
-			(at 196.85 43.18 0)
+			(at 212.09 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7792,7 +7804,7 @@
 			)
 		)
 		(property "MPN" "DG390-5.0-02P"
-			(at 196.85 43.18 0)
+			(at 212.09 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7819,7 +7831,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 72.39 119.38 90)
+		(at 87.63 124.46 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7830,7 +7842,7 @@
 		(fields_autoplaced yes)
 		(uuid "e56d2959-34c8-4568-a8cf-d15fdf563f48")
 		(property "Reference" "R2"
-			(at 72.39 113.03 90)
+			(at 87.63 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7840,7 +7852,7 @@
 			)
 		)
 		(property "Value" "150k"
-			(at 72.39 115.57 90)
+			(at 87.63 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7850,7 +7862,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 72.39 121.158 90)
+			(at 87.63 126.238 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7861,7 +7873,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 119.38 0)
+			(at 87.63 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7872,7 +7884,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 72.39 119.38 0)
+			(at 87.63 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7883,7 +7895,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 72.39 119.38 90)
+			(at 87.63 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7894,7 +7906,7 @@
 			)
 		)
 		(property "MPN" "RC0805JR-07150KL"
-			(at 72.39 119.38 90)
+			(at 87.63 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7921,7 +7933,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 189.23 40.64 270)
+		(at 204.47 45.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7932,7 +7944,7 @@
 		(fields_autoplaced yes)
 		(uuid "ef7e8f00-b3c8-4ad9-9552-5e2d396efd24")
 		(property "Reference" "#PWR014"
-			(at 182.88 40.64 0)
+			(at 198.12 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7943,7 +7955,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 185.42 40.6399 90)
+			(at 200.66 45.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7954,7 +7966,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 40.64 0)
+			(at 204.47 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7965,7 +7977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 40.64 0)
+			(at 204.47 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7976,7 +7988,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 189.23 40.64 0)
+			(at 204.47 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8000,7 +8012,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 72.39 82.55 90)
+		(at 87.63 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8011,7 +8023,7 @@
 		(fields_autoplaced yes)
 		(uuid "f5489698-beef-47b9-bc23-ef3c1075bf0c")
 		(property "Reference" "R1"
-			(at 72.39 76.2 90)
+			(at 87.63 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8021,7 +8033,7 @@
 			)
 		)
 		(property "Value" "150k"
-			(at 72.39 78.74 90)
+			(at 87.63 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8031,7 +8043,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 72.39 84.328 90)
+			(at 87.63 89.408 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8042,7 +8054,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 82.55 0)
+			(at 87.63 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8053,7 +8065,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 72.39 82.55 0)
+			(at 87.63 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8064,7 +8076,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 72.39 82.55 90)
+			(at 87.63 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8075,7 +8087,7 @@
 			)
 		)
 		(property "MPN" "RC0805JR-07150KL"
-			(at 72.39 82.55 90)
+			(at 87.63 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8102,7 +8114,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 81.28 71.12 0)
+		(at 96.52 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8112,7 +8124,7 @@
 		(dnp no)
 		(uuid "f9eb2294-8c32-412d-abbf-8f9505370123")
 		(property "Reference" "#PWR06"
-			(at 81.28 74.93 0)
+			(at 96.52 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8123,7 +8135,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 78.232 67.056 0)
+			(at 93.472 72.136 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8134,7 +8146,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 71.12 0)
+			(at 96.52 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8145,7 +8157,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 71.12 0)
+			(at 96.52 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8156,7 +8168,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 81.28 71.12 0)
+			(at 96.52 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

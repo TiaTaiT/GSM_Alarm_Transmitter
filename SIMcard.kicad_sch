@@ -1172,6 +1172,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "SIM-КАРТА"
+		(exclude_from_sim no)
+		(at 152.654 21.844 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "cb5f5a46-9490-4899-860f-3f9d9800322c")
+	)
 	(junction
 		(at 116.84 78.74)
 		(diameter 0)

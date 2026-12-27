@@ -1783,6 +1783,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "ВВОД ПИТАНИЯ"
+		(exclude_from_sim no)
+		(at 149.352 18.542 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "790b46d5-f58a-42ae-878b-a5df4d810a35")
+	)
 	(junction
 		(at 115.57 76.2)
 		(diameter 0)
